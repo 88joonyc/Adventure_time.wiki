@@ -20,10 +20,13 @@ hashedPassword | varchar       | not null
 id            | int           | not null, primary key
 host_id         | int           | not null
 venue_id        | int           | not null
-venue_id        | int           | not null
-startDate     | datetime      | not null
-endDate       | datetime      | not null
-
+category_id        | int           | not null
+name        | string(255)           | not null
+details        | string(5000)           | not null
+start_time     | datetime      | not null
+end_time      | datetime      | not null
+category_id        | int           | not null
+category_id        | int           | not null
 * `toyId` references `toys` Table
 * `userId` references `users` Table
 
