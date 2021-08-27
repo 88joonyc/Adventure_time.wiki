@@ -3,7 +3,7 @@ Adventure Time, an Eventbrite clone, is a website for users to share events and 
 
 # 1. New account creation, login, log out, and guest/demo login
 * Users can sign up, log in, log out and browse.
-* Users can't use certain features without logging in (create events, register for events, like/heart an event).
+* Users can't use certain features without logging in (create events, register for tickets to events, like/heart an event).
 * If not logged in while interacting with a feature, and message will pop recommending them to either login or create an account.
 * Logged-in users are directed to the home page.
 * Logged out users are directed to the login page.
@@ -14,36 +14,32 @@ Visit the live app powered by ^ [here](https://thefastandthecurious.herokuapp.co
 
 
 # 3. events
-* Logged in users can create posts.
-* Logged in users can edit and delete their own posts.
-* All users can view a sampling of the most recent posts.
-* A post can include text, images, a section for tags (Bonus: like)
+* Logged in users can create events.
+* Logged in users can edit and delete their own events.
+* All users can view a sampling of the most recent event.
+* A post can include text, images, a section for categories and venues (Bonus: hearts)
 
-# 4. Comments
-* Logged in users can create comments on posts.
-* Logged in users can edit and delete their own comments.
-* All users can view comments on posts.
+# 4. tickets
+* Logged in users can register for tickets to an event.
+* Logged in users can unregister tickets to events they had registered for.
 
-# 5. Search
-* All users can see how many users have liked a post or comment.
-* All users can search by tag.
+# 5. hearts (bonus)
+* All users can see how many hearts an event has.
+* All users can search by categories.
 
-# 6. Tags / Topics
-* Logged-in users can add tags to their posts from a pre-defined list, or users can create their own tags.
-* All users can click on tags to view a list of recent posts that contain that tag.
+# 6. Category / Venue
+* Logged-in users can add categories to their events from a pre-defined list.
+* Logged-in users can add venues to their events from a pre-defined list, or create a venue of their own(*bonus)
+* All users can click on categories or venues to view a list of recent events that contain that tag. 
 
 # 7. Production README
 * A brief explanation of what the app is and does.
-* How to start a development environment
 * Technologies used
 * Link to live site
 * Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
 
 # 8. Bonus Features
-* Display a list of recent commonly used tags.
-* Users can search for other users to view all of their posts.
-* *Bonus* / Likes
+* Users can see how many hearts each individual event has.
+* Users can search for events via venue or category tags.
+* *Bonus* / hearts
 
