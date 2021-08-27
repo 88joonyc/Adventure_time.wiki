@@ -18,4 +18,4 @@ Adventure Time, a [Eventbrite](http://www.eventbrite.com/ "Named link title") cl
 ## [Frontend Routes](https://github.com/88joonyc/Adventure_time/wiki/Frontend-Routes "Named link title") 
 > Routes that return an HTML page that the user can interact with
 
-Visit our live app powered by Heroku [here](https://adventure--time.herokuapp.com/ "Named link title")
+Visit the live app powered by Heroku [here](https://adventure--time.herokuapp.com/ "Named link title")
