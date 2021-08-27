@@ -2,6 +2,7 @@
 
 ## Users
 
+
  Column Name   |   Data Type   |    Details 
 -------------  | ------------- | -------------
 id             | integer           | not null, primary key
@@ -15,7 +16,9 @@ updated_at        | timestamp           | not null
 
 * UNIQUE index on [`email`]
 
+
 ## Events
+
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
@@ -37,7 +40,9 @@ updated_at        | timestamp           | not null
 * `venue_id` references `venues` Table
 * `category_id` references `categories` Table
 
+
 ## Categories 
+
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
@@ -46,7 +51,9 @@ type        | string           | not null
 created_at        | timestamp           | not null
 updated_at        | timestamp           | not null
 
+
 ## Venues 
+
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
@@ -61,7 +68,9 @@ longitude        | integer           | not null
 created_at        | timestamp           | not null
 updated_at        | timestamp           | not null
 
+
 ## Tickets
+
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
@@ -72,7 +81,9 @@ event_id           | integer       | not null
 * `user_id` references `users` Table
 * `event_id` references `events` Table
 
+
 ## hearts
+
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
