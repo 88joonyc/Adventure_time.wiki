@@ -1,26 +1,26 @@
 # Database Schema
 
-## users
+## Users
 
  Column Name   |   Data Type   |    Details 
 -------------  | ------------- | -------------
 id             | int           | not null, primary key
 firstName      | varchar       | not null
 lastName       | varchar       | not null
-userName       | varchar       | not null, unique
 email          | varchar       | not null, unique
-picture        | varchar       | 
+image        | varchar       | 
 hashedPassword | varchar       | not null
 
-* UNIQUE index on [`user_name`, `email`]
+* UNIQUE index on [`email`]
 
-## bookings
+## Events
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
 id            | int           | not null, primary key
-toyId         | int           | not null
-userId        | int           | not null
+host_id         | int           | not null
+venue_id        | int           | not null
+venue_id        | int           | not null
 startDate     | datetime      | not null
 endDate       | datetime      | not null
 
