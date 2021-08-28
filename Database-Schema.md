@@ -102,7 +102,7 @@ event_id         | integer           | not null
 ------------- | ------------- | -------------
 id            | integer           | not null, primary key
 promoter_id        | integer           | not null
-event_id         | integer           | not null
+user_id         | integer           | not null
 
 * `promoter_id` references `users` Table
 * `user_id` references `users` Table
