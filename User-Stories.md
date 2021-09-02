@@ -45,7 +45,10 @@ As a User, I want to create an account so I can use the website.
 ***Login Functionality***
 
 **User Story**
-As a User, I want to login with my previously created account so I can use the website. **Acceptance Criteria**
+As a User, I want to login with my previously created account so I can use the website. 
+
+
+**Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Log In (only when not already logged in)
 - [ ] When clicking the link/button the user is redirected to a login form.
 - [ ] After filling out the form with username and password and clicking a Login button the user is logged in.
@@ -57,6 +60,7 @@ As a User, I want to login with my previously created account so I can use the w
 
 **User Story**
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application.
+
 **Acceptance Criteria**
 - [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails.
 - [ ] (Log In) A message is displayed to the end user indicating which fields are invalid.
