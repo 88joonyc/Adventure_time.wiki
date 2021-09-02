@@ -3,8 +3,10 @@
 ## User Auth
 
 ***Replace default README File***
+
 **User Story**
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project.
+
 **Acceptance Criteria**
 - [ ] Readme located at the root of your project has been updated with info from the wiki. See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example.
 
@@ -12,6 +14,7 @@ As a Project Manager, I want to see a completed Readme file so that I can unders
 
 **User Story**
 As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs.
+
 **Acceptance Criteria**
 - [ ] Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator
 
@@ -19,6 +22,7 @@ As a Project Manager, I want to see an updated favicon so that I can easily iden
 
 **User Story**
 As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.
+
 **Acceptance Criteria**
 - [ ] The cloned starter app has been deployed to Heroku.
 
@@ -36,6 +40,7 @@ As a Developer, I want to display links to my GitHub and LinkedIn profiles so th
 As a User, I want to create an account so I can use the website.
 
 **Acceptance Criteria**
+
 - [ ] A link/button appears in the navigation for Sign Up (only when not already logged in)     
 - [ ] When clicking the link/button the user is redirected to a sign up form.
 - [ ] After filling out the form and clicking a Submit button an account is created.
@@ -47,8 +52,8 @@ As a User, I want to create an account so I can use the website.
 **User Story**
 As a User, I want to login with my previously created account so I can use the website. 
 
-
 **Acceptance Criteria**
+
 - [ ] A link/button appears in the navigation for Log In (only when not already logged in)
 - [ ] When clicking the link/button the user is redirected to a login form.
 - [ ] After filling out the form with username and password and clicking a Login button the user is logged in.
@@ -62,6 +67,7 @@ As a User, I want to login with my previously created account so I can use the w
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application.
 
 **Acceptance Criteria**
+
 - [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails.
 - [ ] (Log In) A message is displayed to the end user indicating which fields are invalid.
 - [ ] (Sign Up) If the username/email already exists, the signup form fails
@@ -71,6 +77,7 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 
 **User Story**
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission.
+
 **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Log Out (only when logged in)
 - [ ] When clicking this button/link the session ends and the user is logged out.
@@ -81,6 +88,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 **User Story**
 As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.
+
 **Acceptance Criteria**
 - [ ] A link/button appears in the navigation form and/or Login Form titled “Demo Login” (only when logged out)
 - [ ] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form.
@@ -113,18 +121,21 @@ As a non-verified and verified user, I want to be able to see the events offered
 ***Create Events***
 
 **User Story**
-As a verified user, I want to be able to create events to share with other users and invite them to my event. **Acceptance Criteria**
+As a verified user, I want to be able to create events to share with other users and invite them to my event. 
+
+**Acceptance Criteria**
 - [x] once verified, nav-bar will have switched from signup/login to verified users nav-bar which includes a create event button
 - [x] clicking on the "add" button will take the verified user to a form to complete with necessary error handlers for required criteria in order to submit/create a new entry for the event.
 - [x] non-verified users will not have any access to this form.
 - [x] verified user will enter the title for the event along with selecting the category, location, start and end times, capacity limit, an image if possible, and a description for the event.
-- [x] once all necessary inputs are fulfilled, the verified user can submit the form, in which the page will take the verified user to the home "/" page. all events will be categorized and according to what they were set as when the event was created, categoriz by location
+- [x] once all necessary inputs are fulfilled, the verified user can submit the form, in which the page will take the verified user to the home "/" page. all events will be categorized and according to what they were set as when the event was created, categorized by location
 
 
 ***Edit (Update) Events***
 
 **User Story**
 As a verified user, I want to be able to edit the events that I have created.  
+
 **Acceptance Criteria**
 - [ ] verified users will have access to the edit an event that they created through the popup modal on the homepage.
 - [ ] edit and delete buttons will be visible under the heart button for verified users on their created events
@@ -135,6 +146,7 @@ As a verified user, I want to be able to edit the events that I have created.
 
 **User Story**
 As a verified user, I want to be able to delete the events that I have created. 
+
 **Acceptance Criteria**
 - [ ] verified users will be able to delete events that they created/own by pressing on the delete button on the homepage
 - [ ] all owned/created events will be listed out for the verified users, which a button that allows the verified user will be displayed clearly next to each event
@@ -146,6 +158,7 @@ As a verified user, I want to be able to delete the events that I have created.
 ***View (Read) Tickets***
 **User Story**
 As a verified user, I want to be able to see the tickets that I have registered for on the event page and on a user's ticket page. 
+
 **Acceptance Criteria**
 - [ ] verified users will see a "going" or "not going" on the event page along with a red "unregister" button shown on the ticket panel only if already going
 - [ ] verfieid users will see the event name and image on the user's ticket page which can be navigated to by the navbar
@@ -154,6 +167,7 @@ As a verified user, I want to be able to see the tickets that I have registered 
 ***Register (Create) for Event (Ticket)***
 **User Story**
 As a verified user, I want to be able to register for the events offered on the app/website. 
+
 **Acceptance Criteria**
 - [ ] verified and non-verified users will see events posted on the home/splash landing page; verified users only can also access each individual event page
 - [ ] verified users only will see a registration button for the event on the individual events page
