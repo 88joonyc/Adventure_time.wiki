@@ -1,5 +1,5 @@
 # Welcome to the Adventure Time wiki!
-This is an example based off of [Eventbrite](http://www.eventbrite.com/ "Named link title") 
+This is an example based on [Eventbrite](http://www.eventbrite.com/ "Named link title") 
 
 Adventure Time, a [Eventbrite](http://www.eventbrite.com/ "Named link title") clone, is a social media application that allows users to publicly share, create and register for tickets to events.
 
