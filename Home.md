@@ -9,7 +9,7 @@ Adventure Time, a [Eventbrite](http://www.eventbrite.com/ "Named link title") cl
  List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/88joonyc/Adventure_time/wiki/Database-Schema "Named link title") 
- Schema of the PostgresQL database
+ Schema of the PostgreSQL database
 
 ## [API Documentation](https://github.com/88joonyc/Adventure_time/wiki/API-Documentation "Named link title") 
  API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
