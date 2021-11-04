@@ -95,7 +95,7 @@ event_id         | integer           | not null
 * `event_id` references `events` Table
 
 
-## Follower
+## Followers
 
 
  Column Name  |   Data Type   |    Details 
