@@ -82,7 +82,7 @@ event_id           | integer       | not null
 * `event_id` references `events` Table
 
 
-## hearts
+## Hearts
 
 
  Column Name  |   Data Type   |    Details 
